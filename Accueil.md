@@ -1,4 +1,4 @@
-                                                Bienvenu sur le wiki Oblichain !
+                                            Bienvenu sur le wiki Oblichain !
 
 # PROJET OBLICHAIN
 ## Un protocole numérique tourné vers l'avenir d'un marché en phase avec le XXIème siècle.
